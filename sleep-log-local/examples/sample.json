@@ -1,0 +1,32 @@
+{
+  "date": "2027-02-01",
+  "bedtime": "2027-01-31T22:45:00",
+  "sleep_onset": "2027-01-31T23:00:00",
+  "awakenings": [
+    {
+      "wake": "2027-02-01T02:00:00",
+      "resume": "2027-02-01T02:30:00",
+      "duration_min": 30
+    }
+  ],
+  "morning_wake": "2027-02-01T08:30:00",
+  "morning_resleeps": [
+    {
+      "start": "2027-02-01T08:50:00",
+      "end": "2027-02-01T09:20:00",
+      "duration_min": 30
+    }
+  ],
+  "final_wake": "2027-02-01T09:20:00",
+  "out_of_bed": "2027-02-01T09:30:00",
+  "summary": {
+    "sleep_latency_min": 15,
+    "night_sleep_min": 540,
+    "awakening_count": 1,
+    "night_awake_min": 30,
+    "morning_resleep_min": 30,
+    "lingering_in_bed_min": 30,
+    "total_sleep_min": 570,
+    "time_in_bed_min": 645
+  }
+}

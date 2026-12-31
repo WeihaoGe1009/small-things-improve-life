@@ -1,0 +1,20 @@
+{
+  "date": null,
+  "bedtime": null,
+  "sleep_onset": null,
+  "awakenings": [],
+  "morning_wake": null,
+  "morning_resleeps": [],
+  "final_wake": null,
+  "out_of_bed": null,
+  "summary": {
+    "sleep_latency_min": null,
+    "night_sleep_min": null,
+    "awakening_count": null,
+    "night_awake_min": null,
+    "morning_resleep_min": null,
+    "lingering_in_bed_min": null,
+    "total_sleep_min": null,
+    "time_in_bed_min": null
+  }
+}
