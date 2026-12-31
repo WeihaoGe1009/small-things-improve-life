@@ -18,4 +18,7 @@ Verb conjugation table to review
 #### Daily verb sentence
 Simple sentence completion to drill verb conjugations.
 
+### sleep-log-local
+A small sleep log local dashboard created with ChatGPT, to track sleep quality. I report my sleep situation with estimated time of falling asleep, wake-ups, and lingerings, etc to an LLM, ask it to create a json file, and upload to the dashboard to track my sleep quality within a month. 
+
 
